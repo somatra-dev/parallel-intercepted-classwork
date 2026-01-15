@@ -29,7 +29,6 @@ export default function PhotosPage() {
                                 alt={photo.alt}
                                 className="object-cover w-full h-full transition-transform group-hover:scale-105"
                             />
-
                         </Link>
                     ))}
                 </div>

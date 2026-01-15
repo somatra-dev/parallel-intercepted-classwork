@@ -25,8 +25,6 @@ export default async function PhotoModal({
             className="w-full h-auto"
         />
         <div className="px-6 py-4">
-          <p className="text-sm text-muted-foreground">
-          </p>
           <p className="text-xs text-muted-foreground mt-2">
             Photo ID: {id}
           </p>
