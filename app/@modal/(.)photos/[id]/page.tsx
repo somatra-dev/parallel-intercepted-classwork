@@ -26,7 +26,6 @@ export default async function PhotoModal({
         />
         <div className="px-6 py-4">
           <p className="text-sm text-muted-foreground">
-            {photo.description}
           </p>
           <p className="text-xs text-muted-foreground mt-2">
             Photo ID: {id}
